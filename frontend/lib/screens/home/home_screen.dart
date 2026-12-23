@@ -17,8 +17,6 @@ const List<String> _categories = [
   'Drinks',
   'Fruits',
   'Snacks',
-  'GCA Exclusive',
-  'GTR Exclusive',
 ];
 
 class HomeScreen extends ConsumerWidget {
