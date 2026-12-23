@@ -147,6 +147,30 @@ Host the generated `frontend/build/web` folder on any static host:
 | **Vercel** | Import the repo, framework **Other**, build `cd frontend && flutter build web`, output `frontend/build/web` |
 | **GitHub Pages** | Push `build/web` contents to a `gh-pages` branch (or use an action such as `flutter action` with `flutter build web`) |
 
+#### GitHub Pages — step by step (only `flutter build web`)
+
+```powershell
+cd frontend
+flutter build web --release --base-href /jabchay_app/
+cd build\web
+git init
+git add .
+git commit -m "deploy"
+git push -f https://github.com/OebMengly25/jabchay_app.git HEAD:gh-pages
+```
+
+Then in the repo on GitHub: **Settings → Pages → Source: Deploy from a branch →
+`gh-pages` / root**. The site appears at
+<https://oebmengly25.github.io/jabchay_app/>.
+
+Re-run those commands after every frontend change. Once the backend is hosted,
+bake its URL into the build:
+
+```powershell
+flutter build web --release --base-href /jabchay_app/ --dart-define=API_BASE_URL=https://YOUR-BACKEND.onrender.com/api
+```
+
+
 Tell the backend where the site lives:
 
 ```powershell
