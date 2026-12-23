@@ -58,7 +58,7 @@ docker compose up --build
 ```
 
 - API: <http://127.0.0.1:7186/docs>
-- MongoDB: `mongodb://localhost:8198/jabchay` (data kept in the `mongo-data` volume)
+- MongoDB: `mongodb://localhost:27017/jabchay` (data kept in the `mongo-data` volume)
 
 Seed the sample products once (from the host, with the API running):
 
@@ -76,7 +76,7 @@ Either create a free [MongoDB Atlas](https://www.mongodb.com/atlas) cluster, or
 run MongoDB locally with Docker:
 
 ```powershell
-docker run -d -p 8198:27017 --name jabchay-mongo mongo
+docker run -d -p 27017:27017 --name jabchay-mongo mongo
 ```
 
 #### 2. Backend (FastAPI)

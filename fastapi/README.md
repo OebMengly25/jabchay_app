@@ -56,7 +56,7 @@ the root `.env` and points `MONGODB_URI` at the `mongodb` service.
 - Python 3.11+ (tested on 3.14)
 - MongoDB — either [MongoDB Atlas](https://www.mongodb.com/atlas) (free tier)
   or a local MongoDB (Docker: `docker compose up mongodb`, or
-  `docker run -d -p 8198:27017 --name jabchay-mongo mongo`)
+  `docker run -d -p 27017:27017 --name jabchay-mongo mongo`)
 
 ### 2. Install dependencies (from the project root)
 
@@ -123,7 +123,7 @@ docker compose up --build
 ```
 
 builds `fastapi/Dockerfile` + `mongodb/Dockerfile` and starts both containers
-(API on `:7186`, MongoDB on `:8198`).
+(API on `:7186`, MongoDB on `:27017`).
 
 ## Telegram bot setup
 
