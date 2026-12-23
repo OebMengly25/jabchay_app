@@ -13,6 +13,7 @@ from motor.motor_asyncio import AsyncIOMotorClient
 load_dotenv(Path(__file__).resolve().parent.parent / ".env")
 
 PRODUCTS = [
+    # ---------- Drinks ----------
     {
         "name": "Ice Peach Tea",
         "description": "Refreshing, ice cold, peaches flavor",
@@ -29,16 +30,72 @@ PRODUCTS = [
         "image_url": "https://images.unsplash.com/photo-1595981267035-7b04ca84a82d?w=600&q=80&fit=crop",
         "is_available": True,
     },
-    # Want more variety for the Fruits / Snacks chips? Duplicate a block,
-    # change name/category/image_url, then run `python seed.py` again:
-    # {
-    #     "name": "Fresh Watermelon",
-    #     "description": "Chilled watermelon slices, no added sugar",
-    #     "price": 1.75,
-    #     "category": "Fruits",
-    #     "image_url": "https://images.unsplash.com/photo-1497534446932-c925b458314e?w=600&q=80&fit=crop",
-    #     "is_available": True,
-    # },
+    {
+        "name": "Classic Milk Tea",
+        "description": "Creamy milk tea with chewy tapioca pearls",
+        "price": 1.75,
+        "category": "Drinks",
+        "image_url": "https://images.unsplash.com/photo-1558857563-b371033873b8?w=600&q=80&fit=crop",
+        "is_available": True,
+    },
+    {
+        "name": "Strawberry Limeade",
+        "description": "Sweet strawberries, fresh lime, ice cold",
+        "price": 1.50,
+        "category": "Drinks",
+        "image_url": "https://images.unsplash.com/photo-1497534446932-c925b458314e?w=600&q=80&fit=crop",
+        "is_available": True,
+    },
+    # ---------- Fruits ----------
+    {
+        "name": "Fresh Watermelon",
+        "description": "Chilled watermelon slices, no added sugar",
+        "price": 1.75,
+        "category": "Fruits",
+        "image_url": "https://images.unsplash.com/photo-1587049352846-4a222e784d38?w=600&q=80&fit=crop",
+        "is_available": True,
+    },
+    {
+        "name": "Fresh Apples",
+        "description": "Crisp red apples, washed and ready to eat",
+        "price": 1.00,
+        "category": "Fruits",
+        "image_url": "https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?w=600&q=80&fit=crop",
+        "is_available": True,
+    },
+    {
+        "name": "Bananas",
+        "description": "Ripe sweet bananas, a natural energy snack",
+        "price": 0.75,
+        "category": "Fruits",
+        "image_url": "https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?w=600&q=80&fit=crop",
+        "is_available": True,
+    },
+    # ---------- Snacks ----------
+    {
+        "name": "French Fries",
+        "description": "Golden crispy fries with herbs",
+        "price": 1.50,
+        "category": "Snacks",
+        "image_url": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=600&q=80&fit=crop",
+        "is_available": True,
+    },
+    {
+        "name": "Chicken Tenders",
+        "description": "Crispy chicken tenders with dip",
+        "price": 2.25,
+        "category": "Snacks",
+        "image_url": "https://images.unsplash.com/photo-1562967914-608f82629710?w=600&q=80&fit=crop",
+        "is_available": True,
+    },
+    {
+        "name": "Chocolate Candy Bar",
+        "description": "Your favorite chocolate bar for a sweet break",
+        "price": 1.00,
+        "category": "Snacks",
+        "image_url": "https://images.unsplash.com/photo-1621939514649-280e2ee25f60?w=600&q=80&fit=crop",
+        "is_available": True,
+    },
 ]
 
 
